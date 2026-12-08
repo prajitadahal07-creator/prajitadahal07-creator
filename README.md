@@ -36,13 +36,11 @@ I am an Information System and Analytics student passionate about transforming d
 |Operations Management Foundations | LinkedIn Learning | [View Certificate](https://www.linkedin.com/learning/certificates/c00f5d480883d9ae6328255e8c9e62b483c44657949125e7c87567df7adda8db) |
 
 
-### Career Interests
+##Career Interests
+
 - Data Analytics
 - Business Intelligence
 - Business Analytics
 - HRIS Administration
 - HRIS Analyst
 
-## Currently Learning
-
--Continuously expanding my knowledge and developing new technical and professional skills through coursework and independent projects.
