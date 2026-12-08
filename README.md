@@ -1,10 +1,15 @@
 ![Portfolio Banner](./portfolio-banner.png)
+
+[About Me](#about-me) |
+[Technical Skills](#technical-skills) |
+[Featured Projects](#featured-projects) |
+[Certifications](#certifications)
 # Welcome to My Portfolio
 
 ## About Me
 I am an Information System and Analytics student passionate about transforming data into meaningful insights and supporting data-driven business decisions. This portfolio showcases my academic work, personal projects, technical skills, and professional development.
 
-## Skills & Technologies
+## Technical Skills
 
 - Microsoft Power BI
 - Data Analysis
@@ -21,6 +26,9 @@ I am an Information System and Analytics student passionate about transforming d
 **Tools**- Microsoft Power BI, Microsoft Excel
 
 **[View Project](https://github.com/prajitadahal07-creator/Ecommerce-PowerBI-Dashboard)**
+
+### Certifications
+
 
 ### Career Interests
 - Data Analytics
