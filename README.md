@@ -16,7 +16,11 @@ I am an Information System and Analytics student passionate about transforming d
 
 ### E-Commerce Power BI Dashboard
 
-Independently developed a five-page interactive dashboard analyzing e-commerce sales, inventory performance, customer behavior, and revenue trends.
+-Independently developed a five-page interactive dashboard analyzing e-commerce sales, inventory performance, customer behavior, and revenue trends.
+
+**Tools**- Microsoft Power BI
+
+**[View Project](https://github.com/prajitadahal07-creator/Ecommerce-PowerBI-Dashboard)**
 
 ### Career Interests
 - Data Analytics
@@ -25,4 +29,4 @@ Independently developed a five-page interactive dashboard analyzing e-commerce s
 
 ## Currently Learning
 
-Continuously expanding my knowledge and developing new technical and professional skills through coursework and independent projects.
+-Continuously expanding my knowledge and developing new technical and professional skills through coursework and independent projects.
