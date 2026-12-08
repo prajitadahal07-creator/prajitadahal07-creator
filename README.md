@@ -1,4 +1,4 @@
-
+![Portfolio Banner](./portfolio-banner.png)
 # Welcome to My Portfolio
 
 ## About Me
