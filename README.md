@@ -18,7 +18,7 @@ I am an Information System and Analytics student passionate about transforming d
 
 -Independently developed a five-page interactive dashboard analyzing e-commerce sales, inventory performance, customer behavior, and revenue trends.
 
-**Tools**- Microsoft Power BI
+**Tools**- Microsoft Power BI, Microsoft Excel
 
 **[View Project](https://github.com/prajitadahal07-creator/Ecommerce-PowerBI-Dashboard)**
 
@@ -26,6 +26,8 @@ I am an Information System and Analytics student passionate about transforming d
 - Data Analytics
 - Business Intelligence
 - Business Analytics
+- HRIS Administration
+- HRIS Analyst
 
 ## Currently Learning
 
