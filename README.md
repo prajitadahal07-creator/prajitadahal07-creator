@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**prajitadahal07-creator/prajitadahal07-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Welcome to My Portfolio
 
-Here are some ideas to get you started:
+## About Me
+I am an Information System and Analytics student passionate about transforming data into meaningful insights and supporting data-driven business decisions. This portfolio showcases my academic work, personal projects, technical skills, and professional development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills & Technologies
+
+- Microsoft Power BI
+- Data Analysis
+- Data Visualization
+- Business Intelligence
+- Analytical Problem-Solving
+
+## Featured Projects
+
+### E-Commerce Power BI Dashboard
+
+Independently developed a five-page interactive dashboard analyzing e-commerce sales, inventory performance, customer behavior, and revenue trends.
+
+### Career Interests
+- Data Analytics
+- Business Intelligence
+- Business Analytics
+
+## Currently Learning
+
+Continuously expanding my knowledge and developing new technical and professional skills through coursework and independent projects.
